@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35719252/README.md)
 # COGS 118D Final Project: replicating and extending Palminteri et al. (2017)
 
 ## Empirical fits and perseveration extension
